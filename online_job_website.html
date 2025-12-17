@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Job Opportunity</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #4f46e5;
+    }
+    .salary {
+      font-size: 1.4rem;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #4f46e5;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #4338ca;
+    }
+    .section {
+      margin: 60px 0;
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .apply {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      max-width: 600px;
+      margin: auto;
+    }
+    .apply input, .apply textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    footer {
+      background: #111827;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Online Job Opportunity</h1>
+  <p>Work from home | Student-friendly | Part-time & Full-time available</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Job Positions</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Part-Time Online Job</h3>
+        <p>Flexible working hours. Perfect for students and beginners.</p>
+        <div class="salary">৳10,000 / month</div>
+        <a href="#apply" class="btn">Apply Now</a>
+      </div>
+      <div class="card">
+        <h3>Full-Time Online Job</h3>
+        <p>Stable monthly income with growth opportunities.</p>
+        <div class="salary">৳16,000 / month</div>
+        <a href="#apply" class="btn">Apply Now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Why Join Us?</h2>
+    <ul>
+      <li>100% online work</li>
+      <li>No prior experience required</li>
+      <li>Training & support provided</li>
+      <li>Weekly guidance and mentoring</li>
+      <li>Safe and transparent payment system</li>
+    </ul>
+  </div>
+
+  <div class="section" id="apply">
+    <h2>Apply Now</h2>
+    <div class="apply">
+      <form>
+        <input type="text" placeholder="Your Full Name" required />
+        <input type="email" placeholder="Your Email Address" required />
+        <input type="text" placeholder="Phone / WhatsApp Number" required />
+        <textarea rows="4" placeholder="Why do you want this job?"></textarea>
+        <button type="submit" class="btn">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2025 Online Job Platform | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
